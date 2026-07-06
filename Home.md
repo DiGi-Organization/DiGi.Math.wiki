@@ -2,6 +2,8 @@
 
 Shared mathematics library including linear algebra extensions, matrix operations, curve solvers, and numerical analysis.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 
