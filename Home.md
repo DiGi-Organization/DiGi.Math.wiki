@@ -1,5 +1,3 @@
-# DiGi.Math Wiki
-
 Shared mathematics library including linear algebra extensions, matrix operations, curve solvers, and numerical analysis.
 
 * **Target Framework:** `netstandard2.0`
